@@ -1,6 +1,4 @@
-# diprabardhan.github.io
-
-# Hi there, I'm Dipra Bardhan 👋
+# Hi, I'm Dipra Bardhan 👋
 
 **Product Manager at JPMorgan Chase** | **MBA Candidate (Marketing Management) at Amity University Kolkata**  
 📍 Kolkata / Bengaluru, India
