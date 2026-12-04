@@ -8,9 +8,27 @@
 ---
 
 ### 🧑‍💻 About Me
-Product Manager with a strong foundation in enterprise cloud operations, workflow automation, and B2B/SaaS delivery. I bridge technical engineering with strategic business execution to streamline workflows, enhance service reliability, and drive scalable product solutions. 
+I am a technology professional with 5+ years of experience spanning enterprise cloud operations, AWS infrastructure, workflow automation, B2B technology and SaaS solutions. I specialise in bridging the gap between technology and business by transforming complex operational requirements into scalable, efficient and technology-driven solutions.
 
-With a BTech in Computer Science and Engineering from IIT Kharagpur and hands-on experience managing enterprise systems and cloud infrastructure at Infosys and Bureau Veritas, I focus on process optimization, cross-functional leadership, and customer-centric innovation.
+Throughout my professional journey at Infosys and Bureau Veritas, I have gained hands-on experience in enterprise cloud environments, AWS services, Managed File Transfer (MFT), data integration and workflow automation. I have worked across 100+ enterprise projects, contributing to operational reliability, process optimisation, automation and improved service delivery.
+
+My technical expertise includes AWS (EC2, S3, RDS and IAM), GoAnywhere MFT, Python, PowerShell, Shell Scripting, Docker, Kubernetes, Jenkins, Git and CI/CD practices. I am also interested in Product Management, product strategy, enterprise SaaS, API integrations and cloud-native solutions.
+
+Alongside my professional career, I am pursuing an MBA in Marketing Management at Amity University Kolkata, combining my technical foundation with business strategy, marketing management and customer-centric thinking.
+
+I also have the opportunity to deliver lectures to students at IIM Calcutta on Data Analytics and Machine Learning, sharing practical industry knowledge and perspectives on data-driven decision-making, analytical thinking and emerging technology applications.
+
+Areas of Expertise:
+1. Enterprise Cloud Computing & AWS Architecture
+2. Technical Product Management & Product Strategy
+3. B2B Technology & SaaS Solutions
+4. Workflow Automation & Enterprise Integration
+5. Data Analytics & Machine Learning
+6. DevOps, CI/CD & Infrastructure Management
+7. Business Analysis & Stakeholder Collaboration
+8. Process Optimisation & Digital Transformation
+
+I am passionate about exploring the intersection of technology, business strategy and innovation. My long-term ambition is to contribute to building impactful technology products, scalable enterprise solutions and data-driven business ecosystems.
 
 ---
 
